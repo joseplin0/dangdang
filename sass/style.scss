@@ -1,0 +1,524 @@
+/*
+* @Author: Lin
+* @Date:   2017-03-08 10:22:19
+* @Last Modified by:   Marte
+* @Last Modified time: 2017-03-17 09:18:55
+*/
+$ddcolor:#ff2832;
+$bgcolor:#f9f9f9;
+@mixin icon($w,$h,$x,$y){
+    width:$w + px;height: $h + px;background-position:$x + px $y + px;
+}
+
+//边框，第三参数表示哪个方向无边框;
+@mixin border($w,$c,$decoration){
+        border:$w + px solid $c;
+        border-#{$decoration}:0;
+}
+@mixin border2($a,$b,$c,$d:solid){//两条边框;
+    border-#{$a}:1px $d $c;
+    border-#{$b}:1px $d $c;
+}
+@mixin image(){
+     background:url(../images/sprite.png) no-repeat;display:inline-block;
+}
+@mixin a_link($a:$ddcolor,$b:#000){
+    a{color:$b;&:hover{color:$a}}
+}
+
+//#home_main li{background:#02C4FC url(../images/other/loding.gif) no-repeat center;}
+
+
+.gif{position: absolute;width:1200px;left:0;top:0;z-index:2;height:100%;background:#fff url(../images/other/home_loading.gif) no-repeat center;}
+.loading{visibility:hidden;height:100%;}
+.loaded{visibility:visible;}
+
+.sprite{@include image()};
+/* 首页begin */
+/*顶部广告位*/
+#ad{
+    height:50px;position: relative;
+    .ad_close{
+    display:block;width: 14px;height: 14px;position: absolute;right:5px;top:5px;
+    background-position:0 -46px;cursor:pointer;
+    &:hover{
+        background-position:-14px -46px;
+    }
+}
+}
+/* top begin */
+#top{background:$bgcolor;height: 34px;line-height:32px;border-bottom:1px solid #f2f2f2;
+    a:hover{color:$ddcolor;}
+    .location{float:left;width:91px;padding-top:2px;
+        .location_area{display: block;padding:4px 2px 0 9px;line-height:22px;}
+    }
+    .top_login{
+        span{
+            a{margin-right:4px;
+            }
+            .top_login_link{color:$ddcolor;}
+        }
+    }
+}
+.top_nav{float:right;padding-top:2px;
+    li{float:left;padding-top:4px;height:22px;line-height:21px;background:url(../images/sprite.png) no-repeat left -62px;
+            a{padding:0 7px 0 8px;display: block;line-height:21px;
+                &:hover .icon_phone{@include icon(11,16,-11,-186);}
+            i{float:left;display: inline-block;margin:3px 6px 0 0}
+            .icon_phone{@include icon(11,16,0,-186);}
+            .icon_pull_down{@include icon(11,16,0,-186);}
+            }
+            &.top_nav_cart{background-image:none;
+                .icon_cart{@include icon(14,14,0,-169);}
+                span{color:$ddcolor;font-weight:600;}
+                }
+            }
+        }
+/* top end */
+/* header begin */
+#header{height:100px;}
+.logo{display:block;width:362px;
+    a{width:200px;display:block;overflow:hidden;}
+}
+.search{margin-top:20px;
+    .search_text{float:left;width: 398px;height: 18px;@include border(2,$ddcolor,right);padding:9px 0 9px 10px;}
+    .search_all{width:108px;height:36px;font:16px/36px "Microsoft Yahei";color:#969696;background-color:$bgcolor;display:block;float:left;text-align:center;@include border(2,$ddcolor,left);cursor:pointer;
+        .icon_triangle{@include icon(9,9,0,-203);margin-left:5px;}
+    }
+    .search_btn{float:left;border:0;width:48px;height:40px;background-position:0 -228px;cursor:pointer;}
+    .search_bottom{margin-top:8px;color:#999;
+        a{margin-right:15px;color:#999;
+            &.first{margin:0;}
+            &:hover{color:$ddcolor;text-decoration:underline;}
+        }
+        .search_highlevel{margin:0;}
+    }
+}
+.shopcart{margin-top:20px;
+    a{display:block;padding:0 15px 0 10px;height: 37px;font: 14px/36px "Microsoft Yahei";
+        &:hover{color:$ddcolor;}}
+    .shopcart_cart{background:$ddcolor;border:2px solid $ddcolor;color:#fff;
+        .icon_shopcart{@include icon(23,34,0,-96);margin-right:5px;;vertical-align:middle;}
+        &:hover{background:$bgcolor;border:2px solid #ddd;
+            .icon_shopcart{background-position:0 -134px;}
+        }
+    }
+    .shopcart_order{background:$bgcolor;@include border(2,#ddd,left);}
+}
+
+/* header end */
+/* nav begin */
+#nav{border-bottom:3px solid $ddcolor;
+    li{float:left;
+        &.items{width:200px;background-color:$ddcolor;margin-right:17px;background-position:164px -287px;
+            a{color:#fff;&:hover{color:#fff;}}
+        }
+        a{display:block;height:40px;padding:0 15px;color:#000;font:600 14px/40px "microsoft yahei";
+            &:hover{color:$ddcolor;}
+        }
+    }
+}
+/* nav end */
+/* 主图区 begin */
+.home_banner{padding-bottom:40px;}
+/* 商品分类列表 begin */
+#items_list{padding:5px 0 1px;position:relative;z-index:4;float: left;width: 200px;font: 14px/32px "Microsoft Yahei";background:$bgcolor;
+    .list_hover li{height:30px;padding-left:18px;position:relative;z-index:4;
+        &.active{padding: 0 1px 0 16px;@include border(2,$ddcolor,right);margin: -2px -1px -2px 0;background:#fff;
+            span{color:$ddcolor;}
+            a{color:$ddcolor;font: 16px/30px "Microsoft Yahei";}
+        }
+        a{color:#333;&:hover{text-decoration:underline;}}
+    }
+}
+.list_content {display:none;position: absolute;z-index:3;padding-bottom:12px;height:473px;left: 199px;top: 0px;border: 2px solid #ff2832;width: 979px;padding-left: 18px;overflow: hidden;font-size: 12px;font-family:'Hiragino Sans GB',"Simsun";background-color: #fff;border-top: none 0;
+    ul{padding:20px 10px;display:none;
+        .tag a{float: left;color:#fff;height: 20px;line-height: 20px;padding: 0 28px 0 8px;color: #fff;text-decoration: none;display: inline;margin: 0 10px 3px 0;background: #a2a2a2;}
+        li{padding: 7px 0 5px 0;height:20px;}
+        .list_title{width:70px;color:$ddcolor;font-size: 12px;height: 33px;line-height: 33px;}
+        .list_link{border-bottom: 1px dotted #d5d5d5;width:860px;padding-left:10px;
+
+            a{margin-right:20px;&:hover{color: #f60;text-decoration:underline;}}
+            a.first{margin-right:30px;}
+        }
+    }
+}
+
+/* 商品分类列表 end */
+/* 轮播图 begin */
+#banner{width:796px;float:left;overflow:hidden;
+    li{position:absolute;left:0;top:0;}
+}
+.left_btn,.right_btn{width: 33px;position:absolute;top:50%;margin-top:-35px;opacity: 0.2;  color: #fff;  filter: alpha(opacity=20);background-repeat: no-repeat;font-size:30px;text-align:center;font-family:"宋体";background-color: #000;line-height: 70px;height: 70px;cursor:pointer;
+        &:hover{  opacity: 0.5;  color: #fff;  filter: alpha(opacity=50);}
+    }
+.left_btn{left:-33px;}
+.right_btn{right:-33px;}
+#fucus_box{width:100%;height:326px;position: relative;
+    .piclist li{display:none;}
+    .piclist a{display:block;height:326px;width:796px;}
+    .btnlist{position: absolute;bottom:5px;left:50%;margin-left:-50px;z-index:1;padding:4px 8px;font-size:0;
+        i{display: inline-block;margin-right:10px;width: 20px;height: 20px;color:#fff;border-radius:50%;background-color: #646464;font-size:12px;line-height:20px;cursor:pointer;text-align:center;}
+        i.active{background:$ddcolor;}
+    }
+}
+/* 小图轮播 */
+.banner_small{position: relative;width:100%;height:180px;
+    a{display:block;float:left;color:#eee;position: relative;height:160px;width:198px;border-right:1px solid #ddd;overflow:hidden;
+        img{position: relative;display:block;width:198px;height:160px;}
+        span{display:block;width:100%;height:100%;position:absolute;left:0;top:0;background:#000;opacity:0.04;filter: alpha(opacity=4);}
+        &:hover span{display:none;}
+    }
+    a:hover{text-decoration:underline;}
+    .left_btn,.right_btn{height: 44px;line-height:44px;margin-top:-22px;}
+    li{display:none;}
+}
+
+/* 轮播图 end */
+
+/* 信息列表 begin */
+#news{width:202px;float:left;
+    .news_pic{height:195px;}
+}
+
+.tab{
+    li{margin-left:-2px;cursor:pointer;text-align:center;float: left;background: $bgcolor;border:1px solid #e6e6e6;overflow:hidden;
+        &.first{margin-left:-1px;}
+        &.active{background:#fff;border-bottom:1px solid #fff;}
+    }
+}
+/* 新闻tab */
+.news_inform{overflow:hidden;
+        .inform_title li{text-align:center;cursor:pointer;float: left;background: $bgcolor;width:100px;line-height:29px;height:29px;border-left:1px solid #e6e6e6;
+            &.first{border:0;border-right:1px solid #e6e6e6;}
+            &.active{border:0;background:#fff;}
+        }
+        .inform_content ul{padding:5px 0;display:none;
+            li{@include image();background-position:10px -319px;padding-left:19px;height:25px;line-height:25px;
+                a:hover{color:$ddcolor;}}
+        }
+    }
+/* 商品tab */
+.news_shop{//border-top:1px solid #e6e6e6;
+    .shop_title {//height:29px;
+        li{margin-left:-2px;text-align:center;float: left;cursor:pointer;background: $bgcolor;width:67px;line-height:29px;height:29px;border:1px solid #e6e6e6;overflow:hidden;
+            &.first{margin-left:-1px;}
+            &.active{background:#fff;border-bottom:1px solid #fff;}
+        }}
+    .shop_content li{display:none;}
+}
+/* 信息列表 end */
+/* 主图区 end */
+/* 活动begin */
+.home_seckill{padding-bottom:40px;height:540px;position:relative;}
+/* 秒杀活动  */
+.seckill{width:996px;float:left;height:540px;position: relative;z-index:1;
+    .header{height:38px;border-bottom:2px solid #000;
+        .countdown {position:relative;height:100%;padding-left:113px;background:url(../images/mainpic/home_miaosha.png) no-repeat 78px;
+            a{position:absolute;left:0;@include icon(64,38,0,-345)}}
+            span{float:left;width: 26px;height: 24px;font:14px/24px "";padding: 5px 11px 0 0}
+        .time{margin-left:105px;
+            li{float:left;width: 80px;text-align:center;font:600 20px/38px "microsoft yahei";margin-right:50px;
+                a{color:#000;&.now{color:$ddcolor;}}
+            }
+        }
+    }
+    .content{border-right:1px solid #ccc;border-bottom:1px solid #ccc;
+        li{float:left;border-top:1px solid #ccc;border-left:1px solid #ccc;width: 188px;padding:0 5px;height: 227px;}
+        .info{position:relative;
+            .pic{display:block;text-align:center;width:150px;height:150px;margin:10px auto 0;}
+            .title{overflow:hidden;margin-top:15px;font:12px/18px "microsoft yahei";height:20px;word-wrap:break-word;}
+            .price{color:$ddcolor;font: 12px Arial;span{font-size:16px;margin:0 5px;}del{color:#666;}}
+            .line{width:150px;text-align:center;height:8px;position:absolute;margin-left:19px;top:150px;border-radius: 5px;background: #ffb7b7;p{height:8px;border-radius: 5px;background:$ddcolor;}span{color:#fff;display:block;position:absolute;top:-6px;background: #ffb7b7;left:50%;line-height:20px;margin-left:-35px;border-radius: 10px;height:20px;width:70px;}}
+        }
+
+    }
+}
+/* 厂商周 */
+.firm_week{float: right;
+    .header{width:204px;border-bottom:2px solid $ddcolor;font:20px/38px "";a{color:$ddcolor;}}}
+    .firm_item{border-top:1px solid #ccc;
+        li{width:203px;position: relative;height: 113px;@include border2(right,bottom,#ccc);
+            a{position:absolute;left:0;top:0;}
+        }
+    }
+/* 秒杀活动 end */
+/* 尾品汇 begin */
+.home_vshopping{padding-bottom:40px;position:relative;
+    .header{height:40px;overflow:hidden;.link{float:right;font-size:14px;color: #fa5c98;&:hover{text-decoration:underline;}}}
+    .v_content{@include border2(top,left,#ccc)}
+    .v_content_l{width: 198px;@include border2(right,bottom,#ccc);
+        .v_contnet_pic{height: 280px;border-bottom:1px solid #ccc;}
+        .v_brand{width:198px;background:#F9F9F9;border-right:1px solid #ccc;
+            a{display:block;text-align:center;margin-right:-1px;line-height:139px;width:99px;height:139px;float:left;@include border2(right,bottom,#ccc,dotted)}
+        }
+    }
+    .v_content_r{width:1000px;
+        li{width: 199px;height:280px;overflow: hidden;line-height:280px;overflow:hidden;float: left;@include border2(right,bottom,#ccc);
+            &:hover{border: 3px solid #ff5797;width: 194px;height: 275px;line-height:275px;
+                img{margin: -3px -2px -2px -3px;}
+                }
+        }
+    }
+}
+/* 尾品汇 end */
+/* 当当优选begin */
+.home_goods{padding-bottom:40px;position:relative;
+    .header{height:40px;overflow:hidden;
+        a{color:#000;&:hover{color:$ddcolor;}}
+        .link{font:600 20px/40px "";padding:0 20px 0 6px;
+            &:hover{color:$ddcolor;}
+        }
+        .goods_name{
+            li{float: left;font:600 16px/40px "";padding: 0 30px;margin-left:-13px;@include image();background-position:0 -375px;
+                &.first{background:#fff;}
+                span{font:14px/40px "";margin-left:5px;}
+            }
+        }
+    }
+    .goods_content{@include border2(left,top,#eee);}
+    .goods_shop{width: 400px;
+        li{float:left;width: 199px;height:170px;@include border2(right,bottom,#eee)}
+        a{display:block;}
+    }
+    .goods_ad{width: 398px;height:341px;@include border2(right,bottom,#eee)}
+}
+/* 当当优选end */
+/* 楼层开始 */
+.home_dd{padding-bottom:40px;
+    .dd_title{height:40px;border-bottom:2px solid #000;margin-bottom:15px;;
+        h3{font:600 20px/27px "";float: left;
+            @include a_link();
+        }
+        li{width:114px;height:38px;margin-bottom:-2px;font:14px/42px "Microsoft YaHei";
+            &.first{margin-left:0;}
+            &.active{border: 2px solid #000;font-weight: bold;width: 111px;margin-right:2px;border-bottom:2px solid #fff;line-height:40px;}
+        }
+    }
+    .content_left_pic{width:238px;height: 441px;border:1px solid #eee;}
+    .content_right_pic{width: 670px;height:441px;border-top:1px solid #eee;
+        li{float:left;width: 166px;height: 220px;@include border2(bottom,right,#eee);text-align:center;
+        }
+    }
+}
+/* 图书层 begin */
+#book{padding-bottom:40px;position:relative;
+    /* 图书列表 */
+    .book_list{width:910px;}
+    .book_content{display:none;width:910px;position:relative;overflow:hidden;
+        .pic{margin-top:15px;display:inline-block;width:150px;height:150px;}
+        h3{font:12px/20px "";height:20px;word-wrap:break-word;text-align:left;padding:0 10px;overflow:hidden;a:hover{color:$ddcolor;text-decoration:underline;}}
+        p{color:$ddcolor;text-align:left;margin:5px 0 0 10px;}
+        &.last{
+            .content_right_pic{width:670px;li{width:222px;}.pic{margin:0;display:inline-block;width:100%;height:100%;overflow:hidden;}}
+        }
+    }
+    /* 图书排行榜 */
+    .book_rank{width:278px;height:497px;border:1px solid #eee;
+        .rank_title{height:40px;margin-left:2px;
+            li{width: 139px;height: 49px;line-height:49px;font: 16px/46px "Microsoft YaHei",Simsun;border-top:0;border-right:0;}
+            li.other{border-left:1px solid #fff;margin-left:-2px;}
+
+        }
+    }
+    .rank_content{padding-top:15px;
+        ul{display:none;
+            li{width: 278px;height:32px;line-height:32px;overflow:hidden;border-bottom:1px solid #eee;
+                .num{float:left;width: 25px;padding-left:15px;height:33px;background: #fff;font: 12px/25px Arial;overflow: hidden;}
+                &.first{.num{font-weight:600;color:$ddcolor;}}
+                &.second{.num{color:$ddcolor;}}
+                &.last{border-bottom:0;}
+                a:hover{color:$ddcolor;text-decoration:underline;}
+            }
+            //li.fine{height:32px;}
+            li.wide{height:132px;
+                    display: none;
+                    .img{display: inline-block;width: 90px;height: 90px;margin: 15px 0 0;}
+                    img{width:90;height: 90px;}
+                    .num{height:133px;}
+                    p{height: 100px;margin: 15px 0 0 5px;width: 140px;
+                        a{display: inline-block;width:140px;line-height:20px;}
+                        span{display:block;margin-top:5px;}
+                    }
+                }
+            li.fide{width:150px;}
+        }
+    }
+}
+
+/* 图书轮播图 */
+#book_rollpic{float:left;width:333px;height:220px;@include border2(bottom,right,#eee);
+    li{float: left;display:none;width:333px;}
+    a{display:inline-block;width:100%;height:100%;}
+}
+/* 图书层 end */
+/* 文具用品begin */
+#station{padding-bottom:40px;position:relative;
+    h3{font:600 20px/35px "";
+            @include a_link();
+        }
+    .content{width:1210px;
+        li{
+            width: 230px;height: 140px;border:1px solid #eee;float: left;margin-right:10px;
+        }
+    }
+}
+/* 文具用品end */
+/* 服装 */
+#costume{padding-bottom:40px;position:relative;
+    //.costume_box .costume_content{display:none;}
+}
+
+.dd_tab_content{
+    .content_left_pic{height:521px;}
+    .content_right_pic{width: 960px;height:441px;display:none;
+        li{width: 191px;height: 340px;}
+        .piclist_2 li{height:180px;}
+    }}
+
+/* 服装轮播图 */
+#costume_rollpic{float:left;width:383px;height:340px;@include border2(bottom,right,#eee);
+    li{float: left;display:none;width:383px;}
+}
+/* 品牌轮播图 */
+.brand_rollpic{@include border(1,#eee,top);overflow:hidden;position:relative;width:100%;
+    ul{width:3600px;}
+    li{width:1200px;float: left;a{float:left;display:block;height:50px;width:110px;margin:3px 5px;}}
+    .left_btn,.right_btn{height: 44px;line-height:44px;margin-top:-22px;}
+}
+
+/* 运动户外 */
+#sports{padding-bottom:40px;position:relative;
+}
+#sports_rollpic{float:left;width:383px;height:340px;@include border2(bottom,right,#eee);
+    li{float: left;display:none;width:383px;}
+}
+/* 品牌列表 */
+.brand_list{@include border(1,#eee,top);background:$bgcolor;
+    ul{width:1189px;margin:0 auto;padding:10px 0;}
+    li{float:left;height:44px;width:118px;border-left: 1px dashed #dfdfdf;&.first{border:0;}}
+}
+
+/* 孕婴童 */
+#baby{position:relative;
+    .goods_ad{overflow:hidden;width: 314px;height:389px;
+        li{float: left;}
+        a{width:314px;display:block;height:389px}
+    }
+    .baby_shop_l{width:220px;}
+    .baby_shop_r{width:663px;}
+    .goods_shop{
+        li{width: 220px;height:194px;}
+        a{height:194px;width:220px;}
+    }
+}
+#store{position:relative;}
+
+/* 猜你喜欢 begin */
+#guesslike{position:relative;min-height:400px;_height:400px;
+    .dd_title{color:$ddcolor;border-color:$ddcolor;}
+    .like_content{border:1px solid #eee;padding:10px 0 15px 5px;
+        li{width: 190px;float:left;height: 258px;padding:4px 3px 7px;border:1px solid #fff;
+            &:hover{box-shadow:0 0 5px #ddd;}
+            .title{font:12px/16px "microsoft yahei";height:32px;padding:8px 0 0;margin-bottom: 5px;a:hover{color:$ddcolor;text-decoration:underline;}}
+            .price{color:$ddcolor;font: 18px Arial;}
+        }
+    }
+}
+/* 猜你喜欢 end */
+/* 页脚 begin */
+#footer{padding-bottom:50px;
+    .footer_promise{border-top:2px solid $ddcolor;padding:5px 0;background:#fafafa;border-bottom:1px solid #eee;
+        .wrap{width:970px;}
+        a{display:block;float:left;padding:7px 0 7px 48px;width: 187px;
+            i{display:block;height:52px;width: 138px;background:url(../images/mainpic/footer_bg.png) no-repeat;}
+            .two{background-position: 0 -51px;}
+            .three{background-position: 0 -103px;}
+            .four{background-position: 0 -156px;}
+        }
+    }
+
+}
+/* 服务链接 */
+.footer_links{width:920px;margin:30px auto;
+    dl{width: 153px;text-align:center;float:left;
+        dt{height:36px;font:14px/36px "microsoft yehei";}
+        dd{height:20px;line-height:20px;}
+    }
+    a:hover{color:$ddcolor;text-decoration:underline;}
+}
+.dd_link{height:50px;border-top:1px solid #eee;text-align:center;line-height:50px;
+    span{margin:0 10px;color:#8c8c8c;}
+    @include a_link(#f48570,#8c8c8c);
+}
+.copyright{text-align:center;p{color:#8c8c8c;line-height:20px;&.first{margin-bottom:10px;}}i{margin:0 10px;}@include a_link(#f48570,#8c8c8c);}
+.footer_icon{text-align:center;padding-top:15px;a{margin:0 5px;}}
+/* 页脚 end */
+/* 左侧边栏 begin */
+#aside_left{display:none;left:0;z-index:10;bottom:25px;position: fixed;height:240px;
+    ul{position: relative;}
+    li{height:40px;width:33px;overflow:hidden;background:#f6f6f6;position:relative;font-size:14px;line-height:40px;
+        a{display:block;cursor:default;padding-left:38px;height:40px;background:url(../images/other/fix_box_icon_161205.png) no-repeat -3px 0;color:#fff;
+            span{padding: 0 15px 0 2px;}
+        }
+        .f2{background-position:-3px -40px;}
+        .f3{background-position:-3px -80px;}
+        .f4{background-position:-3px -120px;}
+        .f5{background-position:-3px -160px;}
+        .f6{background-position:-3px -200px;}
+        &.active{width:auto;overflow:visible;}
+        &.active,&.curent{
+            .f1{background-position:-43px 0px;background-color:#93d46f;}
+            .f2{background-position:-43px -40px;background-color: #f97f67;}
+            .f3{background-position:-43px -80px;background-color: #ba99ed;}
+            .f4{background-position:-43px -120px;background-color: #ff857f;}
+            .f5{background-position:-43px -160px;background-color: #72d599;}
+            .f6{background-position:-43px -200px;background-color: #f97f67;}
+        }
+    }
+}
+/* 左侧边栏 end */
+/* 右侧边栏 begin */
+#aside_right{top:0;right:0;width:34px;height:100%;position: fixed;z-index:10;
+    .sale{
+        a{display:block;width:34px;height: 134px;}
+    }
+    .sidebar_top{position:relative;text-align:center;
+        a{display:block;width:34px;color:#fff;height:34px;position:relative;background:url(../images/mainpic/sidebar_icon_411.png) no-repeat 0 0;font: 12px/34px "Arial";
+        &.active{span{left:-79px;display:block;text-align:center;}}
+        }
+        span{width:79px;display:none;height:34px;background:#4f4f4f;position:absolute;top:0;left:0;}
+        .cart{&.active{background-position:-40px 0;} .cartnum{width: 22px;height: 14px;border-radius: 5px;background-color: #ff3228;line-height: 14px;display: block;color: #fff;position: absolute;top: 0px;right: 0;white-space: nowrap;z-index: 2;}}
+        .collect{background-position:0 -35px;&.active{background-position:-40px -35px;}}
+        .browse{background-position:0 -70px;&.active{background-position:-40px -70px;}}
+        .score{background-position:0 -105px;&.active{background-position:-40px -105px;}}
+    }
+    .sidebar_btm{position:absolute;bottom:5px;
+        .code{background-position:0 -140px;
+            &:hover{background-position:-40px -140px;
+                span{left:-110px;padding:5px;display:block;width: 100px;height: 125px;background:#fff;}
+            }
+        }
+        .back_top{background-position:0 -175px;&.active{background-position:-40px -175px;}}
+        .opinion{background-position:0 -214px;&:hover{background-position:-40px -214px;}}
+        i{display:block;width:34px;height:30px;background:#4f4f4f;color:#fff;line-height:30px;margin-top:1px;}
+    }
+}
+/* 右侧边栏 end */
+/* 顶部悬浮 */
+#aside_top{display:none;z-index:20;width:100%;position:fixed;top:0;left:0;height: 52px;background:#E8313E;
+    .aside_logo{float: left;display:block;width:210px;height:42px;margin-top:5px;background:url(../images/mainpic/whitelogo.png) no-repeat;}
+    form{float: left;margin-top:8px;
+        input{width:718px;height:32px;border:0;padding:0 10px;}
+    }
+}
+/* 首页end */
+
+// 引入登陆页面
+@import "_login";
+// 引入注册页面
+@import "_register";
+// 引入购物车页面
+@import "_cart";
+
+@import "_detail";

@@ -1,0 +1,35 @@
+
+<meta charset=utf-8>
+<?php
+session_start();
+
+//注销登录
+//$_SESSION服务器端  cookie客户端
+/*if (@$_GET['action'] == "logout") {
+	unset($_SESSION['userid']);
+	unset($_SESSION['username']);
+	echo '注销登录成功！点击此处 <a href="login.html">登录</a>';
+	exit ;
+}*/
+//登录
+if (!isset($_POST['submit'])) {
+	exit('非法访问!');
+}
+
+
+
+$username = ($_POST['username']);
+$password = MD5($_POST['password']);
+//包含数据库连接文件
+include ('conn.php');
+//检测用户名及密码是否正确
+$check_query = mysql_query("select * from user where user='$username' and password='$password' ");
+if ($result = mysql_fetch_array($check_query)) {
+	echo $username, ' 欢迎你！';
+    header("location: ../index.html");
+	//echo true;
+} else {
+	exit('登录失败！点击此处 <a href="javascript:history.back(-1);">返回</a> 重试');
+	//echo false;
+}
+?>

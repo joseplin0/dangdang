@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>购物车-当当网</title>
+    <link rel="stylesheet" type="text/css" href="css/public.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+    <div class="cart_top">
+        <div id="top">
+            <div class="wrap">
+                <ul class="top_nav clear">
+                    <li class="top_nav_cart"><a href="javascript:;"><i class="sprite icon_cart"></i>购物车<span class="cartnum">0</span></a></li>
+                    <li><a href="javascript:;">我的订单</a></li>
+                    <li><a href="javascript:;">原创征文</a></li>
+                    <li><a href="javascript:;"><i class="sprite icon_phone"></i>手机当当</a></li>
+                    <li><a href="javascript:;">我的当当<i class="sprite icon_pull_down"></i></a></li>
+                    <li><a href="javascript:;">企业采购<i class="sprite icon_pull_down"></i></a></li>
+                    <li><a href="javascript:;">客户服务<i class="sprite icon_pull_down"></i></a></li>
+                </ul>
+                <div class="top_login l">
+                    <span>欢迎光临当当，请
+                        <a class="top_login_link" href="login.html">登陆</a>
+                        <a href="register.html">成为会员</a>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="cart_ad">
+        <div class="cart_wrap">
+            <a href="javascript:;"><img src="images/mainpic/201703091444109357.jpg" alt=""></a>
+        </div>
+    </div>
+    <div class="cart_logo cart_wrap clear">
+        <a class="logo l" href="index.html"><img src="images/mainpic/dd_logo.jpg" alt=""></a>
+        <div class="flow r">
+            <span class="curren">我的购物车</span>
+            <span>填写订单</span>
+            <span>完成订单</span>
+        </div>
+    </div>
+    <div id="cart">
+        <div class="cart_wrap">
+            <div class="cart_empty" style="disp1lay: none;>
+                <p>您的购物车还是空的，您可以：</p>
+                <div class="cart_login">
+                    <a class="btn" href="login.html">立即登陆</a>
+                    <span>登录后购物车的商品将保存到您的账号中，或者</span>
+                    <a class="cart_link" href="index.html">去逛逛</a>
+                </div>
+            </div>
+        </div>
+        <div class="cart_add" style="display:block;">
+            <div class="cart_area">
+                <div class="cart_wrap">
+                    <div class="cart_box">
+                        <i class="icon_car"></i>
+                        配送地区：
+                        <div class="area_select l">
+                            杭州市江干区
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart_wrap">
+                <div class="cart_title">
+                    <p class="p1"><input type="checkbox" class="checkall" checked="checked" name="">全选</p>
+                    <p class="p2">商品信息</p>
+                    <p class="p3">单价（元）</p>
+                    <p class="p3">数量</p>
+                    <p class="p3">金额（元）</p>
+                    <p class="p4">操作</p>
+                </div>
+                <div class="cart_shop">
+                    <ul class="cart_shoplist clear">
+                        <li class="shoplist_check"><input type="checkbox" class="singlecheck" checked="checked" name=""></li>
+                        <li class="shoplist_img"><a href="javascript:;" title=""><img src="" alt=""></a></li>
+                        <li class="shoplist_title"><a href="javascript:;" title="">(</a></li>
+                        <li class="shoplist_price"><span></span></li>
+                        <li class="shoplist_num">
+                            <span>
+                                <a href="javascript:;" class="numcut" title="">-</a>
+                                <input type="text" name="" value="1">
+                                <a href="javascript:;" class="numadd" title="">+</a>
+                            </span>
+                        </li>
+                        <li class="shoplist_moreprice"><span>¥0.00</span></li>
+                        <li class="shoplist_do">
+                            <a href="javascript:;" title="">移入收藏</a>
+                            <a href="javascript:;" title="">删除</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="cart_buy">
+                    <div class="cart_buy_left l">
+                        <input type="checkbox" class="checkall" checked="checked" />全选
+                        <a href="javascript:;" id="delall" title="">批量删除</a>
+                        <span>已经选中<u>1</u>件商品</span>
+                    </div>
+                    <div class="cart_buy_right r">
+                        <a href="javascript:;" class="btn r" title="">结算</a>
+                        <p class="shop_allprice r"><span>总计(不含运费)：</span><strong>¥0.00</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="shoptab cart_wrap">
+        <div class="title"><h3>买过购物车中商品的用户还买了</h3></div>
+        <ul class="tab_shoplist clear">
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+            <li>
+                <a class="tabimg" href="javascript:;" title="">
+                    <img src="" width="150" alt="">
+                </a>
+                <a class="addbtn" href="javascript:;" title="">加入购物车</a>
+                <p class="tabtitle"><a href="javascript:;" title=""></a></p>
+                <p class="tabprice"></p>
+            </li>
+
+        </ul>
+        <div class="left_btn">&lt;</div>
+        <div class="right_btn">&gt;</div>
+    </div>
+    <div id="footer" class="cart_footer">
+        <p class="copyright">Copyright (C) 当当网 2004-2014, All Rights Reserved <a class="validate" href="javascript:;"></a><a href="javascript:;">京ICP证041189号</a> 出版物经营许可证 新出发京批字第直0673号</p>
+    </div>
+    <script src="js/jquery-1.11.3.js"></script>
+    <script src="js/js.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

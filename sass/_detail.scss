@@ -1,0 +1,133 @@
+/*
+* @Author: Lin
+* @Date:   2017-03-10 17:11:30
+* @Last Modified by:   Marte
+* @Last Modified time: 2017-03-15 23:11:31
+*/
+.detail_icon{display:inline-block;vertical-align:middle;background:url(../images/other/product_sprites.png) no-repeat;}
+#deatil_main{font-family: "Simsun","Verdana";color:#666;}
+#deatil_items{
+    height:31px;background:$ddcolor;margin-bottom:10px;
+    li{float: left;padding:0 15px;line-height:31px;text-align:center;}
+    a{color:#fff;}
+    a:hover{text-decoration:underline;}
+    .first{width:100px;}
+}
+
+#deatil_ad{height:63px;margin-bottom:10px;a{display:block;height:63px;background:url(../images/mainpic/2017030614111868266.jpg) no-repeat;}}
+
+.detail_level{height:40px;line-height:40px;b{font-size:14px;}span{margin:0 7px 0 4px;font-family:"宋体"}}
+
+.detail_shop{padding:20px 0 50px;}
+
+/* 商品图片 */
+.shop_pic{position:relative;
+    width: 320px;
+    padding: 0 20px 30px 0;
+    .bigmirror{position:absolute;cursor:move;z-index:10;left:0;top:0;display:none;width:160px;height:160px;background:transparent url(../images/mainpic/zoom_pup.png) repeat scroll 0% 0%;backgrou1nd:#fff;opac1ity:.3;}
+    .pic_normal{height:320px;width:320px;position:relative;margin-bottom:10px;}
+    .pic_small{margin-bottom:10px;
+        li{
+            float: left;width:54px;cursor:pointer;height:54px;margin-right:7px;border:1px solid #fff;
+            &:hover{border:1px solid #eee;}
+        }
+    }
+    .pic_large{width:320px;overflow:hidden;z-index:3;display:none;height:320px;position:absolute;top:0;right:-320px;
+        img{position:absolute;}
+    }
+    .shop_share a{margin-right:6px;}
+}
+
+/* 商品信息 */
+.shop_all{width: 624px;color:#666;
+    // 商品标题
+    .header {font:16px/24px "microsoft yahei";padding:0 6px 15px 0;border-bottom: 1px solid #f5f5f5;p{margin-top:5px;}}
+    // 商品出处、作者、出版社
+    .shop_info{margin-top:5px;span{margin-right:20px;}}
+    .shop_discuss{margin-top:15px;
+        .starbox{width: 70px;margin-right:12px;display:inline-block;height:12px;background:url(../images/mainpic/icon_star.png) repeat-x 0 -12px;}
+        .star{width:100%;height:12px;background:url(../images/mainpic/icon_star.png) repeat-x;display:block;}
+    }
+    // 商品价格
+    .shop_price{padding:0 10px 6px;font-family: "Verdana","Simsun";margin:10px 0 0 -10px;background-color: #ebebeb;color:$ddcolor;}
+    .price_dd{font-size:26px;margin:4px 6px 0 0;line-height:28px;
+        .dd_price_txt{color: #8f8f8f;font-size:12px;}
+
+    }
+    // 商品促销
+    .price_sale{line-height:103px;height:56px;margin-right:8px;}
+    .price_old{color: #8f8f8f;line-height:103px;height:56px;}
+    .left_letter{display:block;height:100%;float: left;letter-spacing: 6px;width:68px;color:#999;}
+    .shop_sale{margin-top:10px;border-bottom: 1px dotted #d7d7d7;
+    }
+    .sale_list{
+        u{background-color: #f66;float: left;margin:3px 15px 0 0;color: #fff;padding: 1px 6px;border-radius: 3px;height: 16px;}
+        .list_book{margin-bottom:5px;
+            .list{height:24px;line-height:22px;span{margin-right:8px;}}
+        }
+        .ebook_buy{border: 1px dotted #d7d7d7;overflow:hidd1en;float: left;padding: 0 8px 0 20px;line-height:22px;height: 22px;display:block;position:relative;&:hover{border: 1px solid $ddcolor;}}
+        .a_checkbox{position:absolute;left:3px;top:4px;}
+    }
+    // 送货地址
+    .shop_area{margin-top:8px;}
+    .area_box{
+        .area_select{float: left;border: 1px solid #ccc;padding:0 4px;height: 18px;line-height:18px;display:block;margin-right:5px;}
+        .shop_has{margin-right:5px;}
+    }
+    // 商品服务
+    .shop_service{margin-top:8px;height:24px;}
+
+    //购买按钮区
+    .buy_box{margin-top:40px;}
+    .buy_num{width:63px;height:36px;margin-right:20px;border: 1px solid #E9E9E9;
+            input{border:0;height: 34px;width: 38px;color:#666;margin-right:2px;line-height:36px;text-align:center;float: left;}
+            .add_btn,.cut_btn{width:23px;height:17px;display:block;float: left;text-align:center;background:#E9E9E9;}
+            .add_btn{margin-bottom:2px;}
+        }
+    // 购物车按钮
+    .shop_btn{
+        .btn{height:34px;padding:0 15px;width:auto;font-size:16px;line-height:34px;margin-right:8px;}
+        .addcart_btn{height:36px;line-height:36px;&:hover{background-color: #f00000;}}
+        .buy_btn{background-color: #FFEDEE;color:$ddcolor;border: 1px solid #ff2832;&:hover{background-color: #ffd7d7;}}
+    }
+}
+
+/* 商家信息 */
+.shop_store{width: 180px;padding-left:10px;border-left:1px solid #F5F5F5;
+    // 标题
+    .title{line-height: 18px;font-size:12px;font-weight:100;color:$ddcolor;padding:16px 0 8px;border-bottom: 1px dotted #ccc;border-top: 1px solid #f5f5f5;}
+    .icon_dd{width:18px;height:18px;background-position: 0 -230px;margin-right:5px;}
+    .store_service{border-bottom: 1px dotted #ccc;padding: 3px 0 6px;
+        li{float: left;height:26px;line-height:26px;width: 90px;
+            i{display:inline-block;vertical-align:middle;background:url(../images/other/product_sprites.png) no-repeat -20px -250px;width: 20px;height: 20px;margin-right:5px;}
+            &.other{width:100%}
+            &.service_pay i{background-position: -60px -250px;}
+            &.service_support i{background-position: 0 -250px;}
+            &.service_spread i{background-position: -80px -250px;}
+            &.service_change i{background-position: -40px -250px;}
+            &.service_return i{background-position: -20px -270px;}
+            &.service_card i{background-position: -42px -814px;}
+        }
+
+        a{color: #855758;}
+        a:hover{text-decoration:underline;}
+    }
+    .people_service{margin-top:10px;
+        span{padding:5px;width: 70px;display:inline-block;height: 27px;background: url(../images/other/service_dj.gif) no-repeat 0 0;margin-left:10px;}
+    }
+    .other_store{padding-bottom:10px;
+        li{border-top: 1px dotted #ccc;line-height:18px;padding: 6px 0 6px 9px;}
+        a{float: left;width:90px;&:hover{text-decoration:underline;}}
+        span{width:170px;float: left;}
+        .price{width:75px;text-align:right;font-family: "Verdana","Simsun";}
+        .one{background:#F5F5F5;}
+        .one,.two{border:0;}
+    }
+}
+
+.detail_content{background:url(../images/other/shop.png) no-repeat;height:1049px;padding-bottom:50px;
+    .content_left{width: 210px;}
+}
+.seenlist{margin-bottom:20px;border:1px solid #ccc;
+    h3{padding-left:5px;height:30px;font:14px/30px "";}
+}

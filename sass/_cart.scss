@@ -1,0 +1,109 @@
+/*
+* @Author: Lin
+* @Date:   2017-03-10 15:08:58
+* @Last Modified by:   Marte
+* @Last Modified time: 2017-03-14 17:11:23
+*/
+/* 购物车页面 */
+
+.cart_bg{background:#F9F9F9;}
+.cart_wrap{width: 960px;margin:0 auto;}
+
+.cart_top{
+    .wrap{width: 960px;}
+}
+
+.cart_ad{
+    margin-top:20px;
+}
+
+.cart_logo{margin-top:20px;
+    .logo{margin-left:10px;width:260px;}
+    .flow{margin-top:10px;width: 634px;height: 36px;background:url(../images/mainpic/procedure_bg.png) no-repeat;
+        span{width:209px;display:inline-block;text-align:center;font-size:14px;line-height:36px;}
+        .curren{width:206px;color:#Fff;}
+    }
+}
+
+#cart{margin-top:30px;border-top:4px solid $ddcolor;
+
+}
+
+/* 购物车空 */
+.cart_empty{background:url(../images/mainpic/empty.png) no-repeat 100px;height:200px;padding: 90px 0 0 495px;
+    .btn{width: 116px;height: 38px;margin: 30px 20px 0 0;border-radius:2px;font:18px/38px ""}
+    .cart_link:hover{color:$ddcolor;text-decoration:underline;}
+}
+.cart_add{display:none;
+     a{color:#333;}
+    a:hover{color:$ddcolor;text-decoration:underline;}
+}
+.cart_area{
+    height:40px;background:#F6F6F6;padding-top:16px;
+    .cart_box{width:174px;line-height: 22px;background-color: #fcfcfc;color:#969696;position:relative;height: 22px;padding: 0 15px;border-radius: 12px;border: 1px solid #ebebeb;}
+    .icon_car{width: 22px;margin-right:2px;float:left;height:22px;background: url(../images/other/icon_sprite.png) 0 5px no-repeat;display:inline-block;}
+    .area_select{position:absolute;right:15px;top:-1px;border: 1px solid #ccc;padding:0 4px;height: 22px;line-height:22px;cursor:pointer;background:url(../images/other/icon_sprite.png) no-repeat right -53px #fff;color:#666;}
+}
+.cart_title{margin-top:10px;line-height: 36px;height: 36px;color:#999;
+    input{margin-right:5px;}
+    p{float: left;height:36px;}
+    .p1{width:202px;}
+    .p2{width: 290px;}
+    .p3{width: 130px;text-align:center;}
+    .p4{width: 70px;}
+}
+.cart_shop{padding-bottom:10px;}
+.cart_shoplist{display: none;border: 1px solid #ebebeb;background-color: #fafafa;padding-top:10px;margin-bottom:-1px;
+    li{height:108px;float: left;line-height:30px;}
+
+    .shoplist_check{padding: 0 0 0 10px;width: 42px;line-height:98px;}
+    .shoplist_img{line-height:98px;margin-right:20px;img{width:80px;height:80px;}}
+    .shoplist_title{width:340px;}
+    .shoplist_price,.shoplist_num,.shoplist_moreprice{width:130px;text-align:center;}
+    .shoplist_price{color:#999;}
+    .shoplist_num{text-align:center;
+        span{display:inline-block;margin-top:5px;}
+        a{display:inline-block;float: left;width:26px;height:26px;background-color: #f4f4f4;line-height:26px;text-align:center;border:1px solid #DCDCDC;
+            &:hover{text-decoration:none;background-color: #fff5f5;}
+        }
+        input{width:36px;float: left;font-weight:600;display:inline-block;height:26px;line-height:26px;text-align:center;border:1px solid #DCDCDC;margin:0 -1px;}
+    }
+    .shoplist_moreprice{color:$ddcolor;}
+    .shoplist_do{width:70px;text-align:right;a{margin:0 5px;}}
+}
+.cart_buy{position:relative;width:960px;color:#999;background: url(../images/other/shopping_total.png) 0 center no-repeat;padding: 0 62px;height:72px;margin:20px auto;left:-62px;}
+.cart_buy_left{height:58px;line-height:58px;
+    input{vertical-align:middle;margin-right:5px;}
+    u{color:$ddcolor;}
+    a{margin:0 30px 0 80px;}
+}
+.cart_buy_right{margin-top:18px;width: 530px;
+    a{width: 116px;height: 38px;border-radius: 2px;font: bold 18px/38px "Microsoft Yahei";color: #fff;
+        &:hover{text-decoration: none;background-color: #F00;color:#fff;}
+    }
+    .shop_allprice{margin-right:10px;
+        strong{color:$ddcolor;font-size:18px;line-height:40px;}
+    }
+}
+.shoptab{position:relative;overflow: hidden;border:1px solid #dcdcdc;margin-bottom: 20px;padding: 10px 0 15px;
+    .title{line-height: 36px;height: 36px;padding-left: 25px;color: #323232;}
+    ul{padding: 5px 4px 0 14px;width:950px;}
+    li{float: left;width: 150px;border: none 0;position:relative;padding: 0 10px 12px;margin: 0 20px 0 0;
+        &:hover{background-color: #f9f9f9;}
+    }
+    h3{font-size: 16px;}
+    .tabimg{margin: 10px 0;display:inline-block;width:150px;height:150px;}
+    .addbtn{width:150px;color:#fff;text-align:center;height:24px;display:inline-block;line-height: 24px;background-color: #ff5e5e;left:10px;top:136px;position:absolute;}
+    p{height:28px;line-height:28px;font-size:16px;
+        a:hover{color:$ddcolor;text-decoration:underline;}
+    }
+    .tabprice{color:$ddcolor;}
+    p.tabtitle{font-size:12px;overflow:hidden;}
+}
+
+
+
+.cart_footer{line-height:44px;color:#666;border-top:2px solid #fa5000;
+    .copyright{margin-top:10px;}
+    .validate{width:40px;height:44px;display:inline-block;background:url(../images/mainpic/validate.gif) no-repeat -5px;}
+}

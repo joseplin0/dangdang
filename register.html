@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>新用户注册 - 当当网</title>
+    <link rel="stylesheet" type="text/css" href="css/public.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body class="register_bg">
+    <!-- 页头 -->
+    <div class="register_head">
+        <div class="wrap clear">
+            <a class="logo l" href="index.html"><img src="images/mainpic/logo_small.png" alt="" /></a>
+            <div class="register_top r clear">
+                <ul class="top_nav clear">
+                    <li class="top_nav_cart"><a href="javascript:;"><i class="sprite icon_cart"></i>购物车<span>0</span></a></li>
+                    <li><a href="javascript:;">我的订单</a></li>
+                    <li><a href="javascript:;">我的当当<i class="sprite icon_pull_down"></i></a></li>
+                    <li><a href="javascript:;">礼品卡</a></li>
+                    <li><a href="javascript:;">手机当当</a></li>
+                    <li><a href="javascript:;">企业销售</a></li>
+                    <li><a href="javascript:;">帮助</a></li>
+                </ul>
+                <p>欢迎光临当当网，请<a class="login_link" href="login.html">登陆</a> <a class="login_link" href="register.html">免费注册</a></p>
+            </div>
+        </div>
+    </div>
+    <!-- 注册 -->
+    <div id="register" class="wrap">
+        <div class="box_shadow">
+            <div class="register_box">
+                <div class="header clear">
+                    <ul class="clear l">
+                        <li class="active"><a href="javascript:;">新用户注册</a></li>
+                        <li><a href="javascript:;">企业用户注册</a></li>
+                    </ul>
+                    <p>
+                        <a class="home" href="javascript:;">当当首页</a>
+                        <a href="javascript:;">注册帮助</a>
+                    </p>
+                </div>
+                <form class="inputbox" action="php/reg.php" method="post">
+                    <div class="register_user register_input">
+                        <em>邮箱／手机号码</em><input type="text" name="username" placeholder="请输入您的邮箱或手机号码"><span></span>
+                    </div>
+                    <div class="tips">
+                        <span></span>
+                    </div>
+                    <div class="register_pass register_input">
+                        <em>登录密码</em><input type="password" name="password"><span></span>
+                    </div>
+                    <div class="tips">
+                        <span></span>
+                    </div>
+                    <div class="register_pass_again register_input">
+                        <em>确认密码</em><input type="password" name=""><span></span>
+                    </div>
+                    <div class="tips">
+                        <span></span>
+                    </div>
+                    <div class="register_code register_input">
+                        <em>验证码</em><input type="text" name=""><span></span>
+                        <a class="code_pic" href="javascript:;"><img src="https://login.dangdang.com/p/tmp_proxy.php?t=1489126723547" width="84" alt=""></a>
+                        <a class="login_link" href="javascript:;">换张图</a>
+                    </div>
+                    <div class="tips"><span></span></div>
+                    <div class="register_read">
+                        <em></em><input type="checkbox" checked="checked" />
+                        我已阅读并同意 <a class="login_link" href="javascript:;">《当当交易条款》</a>和 <a class="login_link" href="javascript:;">《当当社区条款》</a>
+                    </div>
+                    <div class="tips"><span></span></div>
+                    <div class="register_btn" >
+                        <em></em>
+                        <input type="submit" name="submit" value="立即注册">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- 页脚 -->
+    <div id="footer" class="login_footer">
+        <div class="dd_link">
+                <a href="javascript:;">公司简介</a><span>|</span>
+                <a href="javascript:;">Investor Relations</a><span>|</span>
+                <a href="javascript:;">诚聘英才</a><span>|</span>
+                <a href="javascript:;">手机当当</a><span>|</span>
+                <a href="javascript:;">网站联盟</a><span>|</span>
+                <a href="javascript:;">当当招商</a><span>|</span>
+                <a href="javascript:;">机构销售</a><span>|</span>
+                <a href="javascript:;">官方Blog</a>
+        </div>
+        <div class="copyright">
+            <p class="first">Copyright (C) 当当网 2004-2017, All Rights Reserved</p>
+            <p><a href="javascript:;">京ICP证041189号</a><i>|</i><span>出版物经营许可证 新出发京批字第直0673号</span><i>|</i><span>食品流通许可证：SP1101011010021855(1-1)</span></p>
+            <p><span>互联网药品信息服务资格证编号：(京)-非经营性-2012-0016</span><i>|</i><span>京公网安备110101000001号</span></p>
+        </div>
+        <div class="footer_icon">
+            <a href="javascript:;"><img src="images/mainpic/validate.gif" alt=""></a>
+            <a href="javascript:;"><img src="images/mainpic/knetSealLogo.png" alt=""></a>
+            <a href="javascript:;"><img src="images/mainpic/safe.png" alt=""></a>
+            <a href="javascript:;"><img src="images/mainpic/brand_128_47.png" alt=""></a>
+        </div>
+    </div>
+    <script src="js/jquery-1.11.3.js"></script>
+    <script src="js/reg.js"></script>
+</body>
+</html>

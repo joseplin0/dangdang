@@ -1,0 +1,35 @@
+@charset "utf-8";
+/* CSS Document */
+body,ol,ul,h1,h2,h3,h4,h5,h6,p,th,td,dl,dd,form,fieldset,legend,input,textarea,select,td{margin:0;padding:0;}
+body{font:12px "microsoft yahei"; word-wrap:break-word;}
+a,u,s,i{color:#666;text-decoration:none;}
+fieldset,a img,.bor0 {border:0;}
+i,em,strong{font-style:normal;font-weight:100;}
+li{list-style:none}
+img{vertical-align:middle;}
+table{border-collapse:collapse;}
+.ind2{text-indent:2em}
+input,textarea{outline:none;}
+textarea{resize:none;}
+
+
+
+.over{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}
+.vcenter{vertical-align:middle;width:0;height:100%;display:inline-block;}
+.clear{zoom:1;}
+.clear:after{content:"";clear:both;display:block;height:0;overflow:hidden; visibility:hidden;
+}
+.l{float:left;}
+.r{float:right;}
+
+
+
+.wrap{margin:0 auto;width:1200px;}
+
+.btn{width:310px;height:44px;background:#ff2832;display:inline-block;border-radius:5px;text-align:center;font:20px/44px "微软雅黑";color:#fff;}
+.btn:hover{background:#d21f2b;}
+
+.a_checkbox{display: inline-block;width: 12px;height: 12px;font-size: 0;line-height: 36px;border-radius: 3px;background-color: #fff;border: 1px solid #969696;vertical-align:baseline;}
+.a_checkbox:hover{border-color:#ff2832;}
+
+

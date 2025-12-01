@@ -1,0 +1,48 @@
+/*
+* @Author: Lin
+* @Date:   2017-03-10 12:32:09
+* @Last Modified by:   Marte
+* @Last Modified time: 2017-03-13 20:58:26
+*/
+.register_bg{background:#f6f9fb}
+.register_head{background-color: #f6f9fb;
+    .wrap{border-top:2px solid #ddd;border-bottom:2px solid #f07700;width:960px;background:#fff;}
+    .logo{width:171px;height: 71px;display:block;text-align:center;line-height:71px;}
+    .register_top{width:780px;
+        .top_nav{height:21px;padding:0;}
+        p{width:390px;float: right;text-align:right;margin:10px 5px;}
+    }
+}
+
+#register{margin-top:40px;width:960px;margin-bottom:40px;
+    .box_shadow{background:#ebeeef;width:950px;}
+    .register_box{background:#fff;padding:15px 10px 50px;width:930px;position: relative;left:10px;top:-10px;
+        .header{height:47px;border-bottom:1px solid #eee;line-height:46px;padding:15px 15px 0 25px;
+            li{float: left;text-align:center;margin-right:10px;width:135px;height:46px;background:$bgcolor;border: 1px solid #eceef2;font-size:16px;
+                &.active{background:#fff;border-bottom:1px solid #fff;}
+            }
+            p{float: right;a{margin-left:5px;}.home{padding-left:15px;background: url(../images/other/icon_20150706.png) 0 2px no-repeat;}a:hover{color: #ff3c00;}}
+        }
+    }
+    .inputbox{margin-top:50px;font-size:14px;color:#636363;
+        em{width:328px;display:inline-block;text-align:right;padding-right:10px;}
+        .register_input{
+            input{width:290px;height:18px;margin-right:10px;font:14px "微软雅黑";line-height:36px;padding:9px 10px;border-radius: 2px;border: 1px solid #e6e6e6;
+            &:focus{border:1px solid #969696;color: #505050;}
+            &.worn{border-color:#ff4646;;background-color: #fef0ef;color: #f46561;}
+
+            }
+        }
+        .register_code{position:relative;input{width:160px;}span{position:absolute;top:12px;left:497px;}}
+        .tips{margin-left:338px;font-size:12px;height:30px;line-height:30px;}
+        .code_pic{display:inline-block;width:84px;color:$ddcolor;background:#f9f9f9;height:38px;text-align:center;line-height:38px;font-size:20px;margin-left:-10px;}
+        .register_read{font-size:12px;line-height:16px;margin-top:10px;input{vertical-align:middle;}}
+        .register_btn{margin:10px 0 0 40px;input{cursor:pointer;border:0;font-size:16px;display:inline-block;width:178px;height:44px;background:#ff2832;;text-align:center;line-height:44px;border-radius:22px;color:#fff;}input:hover{background-color: #f01923;}}
+        .icon_wrong,.icon_ok{
+            width:16px;height:16px;vertical-align:middle;display:inline-block;background:url(../images/other/icon_20150706.png) no-repeat 2px -18px;
+        }
+        .icon_ok{
+            background-position:0 -38px;
+        }
+    }
+}
